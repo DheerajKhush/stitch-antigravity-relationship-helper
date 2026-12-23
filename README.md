@@ -73,7 +73,7 @@ Run from `nurtured/`.
 - [ ] Fix outstanding lint errors and gate CI on lint
 - [ ] Persist nudges and log entries
 - [ ] Partner sync (backend and auth)
-- [ ] Screenshots in the README
+<!-- - [ ] Screenshots in the README -->
 
 ## License
 
